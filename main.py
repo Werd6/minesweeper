@@ -86,7 +86,7 @@ def handle_click(row, col):
         make_safe_area(row, col)
         first_click = False
     if vals[row][col] == 1:
-        show_game_over()
+        reset_game()
         return
     if vals[row][col] == 0 and disp[row][col] == 0:
         disp[row][col] = 1
